@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Operations</title>
+</head>
+<body>
+
+    <script>
+        const employee = [
+            {
+                "id": 2400321530173,
+                "name": "Sakshi Pandey",
+                "DOB": "12 December 2000"
+            },
+            {
+                "id": 2400321530174,
+                "name": "Shivansh Kumar",
+                "DOB": "12 October 1999"
+            },
+            {
+                "id": 2400321530175,
+                "name": "Jaidev Kumar",
+                "DOB": "12 March 1995"
+            },
+            {
+                "id": 2400321530176,
+                "name": "Vijay Kumar",
+                "DOB": "12 April 2004"
+            }
+        ];
+
+        // Sort employees by name
+        const sorted = [...employee].sort((a, b) =>
+            a.name.localeCompare(b.name)
+        );
+
+        document.write("<h2>Employees Sorted by Name</h2>");
+
+        sorted.forEach(emp => {
+            document.write(
+                emp.id + " | " + emp.name + " | " + emp.DOB + "<br>"
+            );
+        });
+
+        // Filter names ending with Kumari
+        const filtered = employee.filter(emp =>
+            emp.name.toLowerCase().endsWith("kumar")
+        );
+
+        // Sort filtered employees by name
+        const result = filtered.sort((a, b) =>
+            a.name.localeCompare(b.name)
+        );
+
+        document.write("<h2>Employees Whose Name Ends With Kumar</h2>");
+
+        result.forEach(emp => {
+            document.write(
+                emp.id + " | " + emp.name + " | " + emp.DOB + "<br>"
+            );
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Table</title>
+</head>
+<body>
+
+<h2>Student Information Table</h2>
+
+<table border="1" style="width:100%; border-collapse:collapse; text-align:center;">
+
+    
+    <tr>
+        <th colspan="6">Student Details Report</th>
+    </tr>
+
+  
+    <tr>
+        <th rowspan="2">Sr. No.</th>
+        <th rowspan="2">Name</th>
+        <th rowspan="2">Age</th>
+        <th colspan="2">Address</th>
+        <th rowspan="2">Grade</th>
+    </tr>
+
+    
+    <tr>
+        <th>City</th>
+        <th>State</th>
+    </tr>
+
+
+    <tr>
+        <td>1</td>
+        <td>Vanshika Varshney</td>
+        <td>20</td>
+        <td>Delhi</td>
+        <td>Delhi</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>2</td>
+        <td>John Doe</td>
+        <td>25</td>
+        <td>New York</td>
+        <td>New York</td>
+        <td>B+</td>
+    </tr>
+
+    <tr>
+        <td>3</td>
+        <td>Jane Smith</td>
+        <td>30</td>
+        <td>Los Angeles</td>
+        <td>California</td>
+        <td>A+</td>
+    </tr>
+
+   
+    <tr style="background-color: lightyellow;">
+        <td colspan="5"><b>Total Students</b></td>
+        <td><b>3</b></td>
+    </tr>
+
+  
+    <tr style="background-color: lightgray;">
+        <td colspan="2"><b>Date</b></td>
+        <td colspan="4">
+            <script>
+                document.write(new Date().toLocaleDateString());
+            </script>
+        </td>
+    </tr>
+
+  
+    <tfoot>
+        <tr>
+            <td colspan="6">
+                This is the footer of the table.
+            </td>
+        </tr>
+    </tfoot>
+
+</table>
+
+</body>
+</html>

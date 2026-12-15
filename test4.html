@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var age=30
+        var age1="30"
+        console.log(age==age1) //==checks only value
+        console.log(age===age1) //===checks value and type
+
+        console.log(typeof age)
+        console.log(typeof age1)
+
+        document.write("<div style='border:4px solid blue; align:center; margin: auto; background-color:lightblue;width:400px; height:200px; text-align:center; padding-top:80px'>")
+
+        document.write(age==age1)//true
+        document.write("<br>"+(age===age1))//false
+        document.write("<br>Type of age: "+typeof age) //number
+        document.write("<br>Type of age1: "+typeof age1) //string
+        document.write("</div>")
+
+    </script>
+</body>
+</html>

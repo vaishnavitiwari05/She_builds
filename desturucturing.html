@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring Example</title>
+</head>
+<body>
+ 
+<script>
+    // Array Destructuring
+    let [a, b, c] = [1, 2, 3];
+ 
+    console.log('a', a);
+    console.log('b', b);
+    console.log('c', c);
+ 
+    // Object
+    const student = {
+        rollno: 101,
+        name: "jayant kumar",
+        subject: "maths"
+    };
+ 
+    // Object Destructuring
+    const {
+        rollno: my_roll,
+        name: my_name,
+        subject: my_subject
+    } = student;
+ 
+    console.log(`my roll is ${my_roll}`);
+    console.log(`my name is ${my_name}`);
+    console.log(`my subject is ${my_subject}`);
+    const stud1={...student};
+    //destructuring with spread operator 
+    console.log(JSON.stringify(stud1))
+
+    //array destructuring
+    var ar1=[11,22,33,44,55]
+    [a,b,c]=ar1
+    console.log(a,'-','-',b,'-',c)
+</script>
+ 
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock and Counter</title>
+
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .box {
+            text-align: center;
+        }
+
+        .col {
+            width: 200px;
+            height: 120px;
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Clock and Counter</h1>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Digital Clock</h2>
+            <div class="col" id="clock_id"></div>
+        </div>
+
+        <div class="box">
+            <h2>Second Counter</h2>
+            <div class="col" id="counter_id">0</div>
+        </div>
+
+    </div>
+
+    <script>
+        let count = 0;
+
+        function showClock() {
+            document.getElementById("clock_id").innerHTML =
+                new Date().toLocaleTimeString();
+        }
+
+        function showCounter() {
+            count++;
+            document.getElementById("counter_id").innerHTML = count;
+        }
+
+        showClock();
+        setInterval(showClock, 1000);
+        setInterval(showCounter, 1000);
+    </script>
+
+</body>
+</html>

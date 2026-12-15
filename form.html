@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label{
+            width: 800px;
+            float: left;
+            display: block;
+            margin-bottom: 5px;
+            color: rgb(227, 91, 91);
+        }
+    </style>
+</head>
+<body>
+    <form style="border: 10px solid rgb(227, 91, 91); width: 500px; height: 500px; padding: 10px; background-color: rgb(134, 183, 203); color: white; margin-left: 500px; margin-top: 100px;"
+    method="post" >
+        <div>
+            <label>enter id</label>
+            <input type="text" name="id"  required placeholder="enter id">
+            
+        </div>
+        <div>
+            <label>enter password</label>
+            <input type="password" name="password"  required placeholder="enter password">
+        </div>
+        <div>
+            <label>enter email</label>
+            <input type="email" name="email"  required placeholder="enter email">
+        </div>
+        <div>
+            <label>pincode</label>
+            <input type="text" name="pincode"  pattern=""">
+        </div>
+        <div>
+            <label>
+                give number to you profficiency in programming languages between 1 to 10
+            </label>
+            <input type="range" max="10" min="1" name="proficiency" >
+        </div>
+        <div>
+            <label>enter date of birth</label>
+            <input type="date" name="dob"  required placeholder="enter date of birth">
+        </div>
+        <div>
+            <label>choose one hobby </label>
+            <input list="hobby">
+            <datalist id="hobby">
+                <option value="music"></option>
+                <option value="reading">
+                </option>
+                <option value="touring"></option>
+                <option value="driving"></option>
+            </datalist>
+        </div>
+        <div>
+            <label>enter entry time</label>
+            <input type="time" name="entry_time"  required placeholder="enter entry time">
+        </div>
+        <div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>

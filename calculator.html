@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator Using Functions and Switch</title>
+</head>
+<body>
+<script src="script3.js"></script>
+<script>
+
+function input() {
+    let num1 = parseFloat(prompt("Enter First Number"));
+    let num2 = parseFloat(prompt("Enter Second Number"));
+    let choice = prompt(
+        "Enter Operation:\n1. Addition\n2. Subtraction\n3. Multiplication\n4. Division"
+    );
+
+    switch (choice) {
+        case "1":
+            addition(num1, num2);
+            break;
+
+        case "2":
+            subtraction(num1, num2);
+            break;
+
+        case "3":
+            multiplication(num1, num2);
+            break;
+
+        case "4":
+            division(num1, num2);
+            break;
+
+        default:
+            document.write("Invalid Choice");
+    }
+}
+
+/*function addition(a, b) {
+    document.write("Addition = " + (a + b));
+}
+
+function subtraction(a, b) {
+    document.write("Subtraction = " + (a - b));
+}
+
+function multiplication(a, b) {
+    document.write("Multiplication = " + (a * b));
+}
+
+function division(a, b) {
+    if (b == 0) {
+        document.write("Division by zero is not possible");
+    } else {
+        document.write("Division = " + (a / b));
+    }
+}
+
+*/input();
+
+</script>
+
+</body>
+</html>

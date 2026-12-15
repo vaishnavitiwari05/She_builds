@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const book={
+            "isbn:":2400321530173,
+            "banme":"JavaScript",
+            "cost":1000,
+            displayBook(){
+                alert("Book is"+JSON.stringify(book))
+            }
+        }
+
+        const employee=[{
+            "id":2400321530173,
+            "name":"Sakshi Pandey",
+            "DOB":"12 December 2000",
+           
+            },
+            {
+            "id":2400321530174,
+            "name":"Shivansh Kumar",
+            "DOB":"12 October 1999",
+           
+            },
+            {
+            "id":2400321530175,
+            "name":"Jaidev Kumar",
+            "DOB":"12 March 1995",
+           
+            },
+            {
+            "id":2400321530176,
+            "name":"Vijay Kumar",
+            "DOB":"12 April 2004",
+           
+            }
+        
+        
+        ]
+        
+        document.write("Book Information<p>")
+        document.write("<br> book in json format <br>"+JSON.stringify(book)+"<br>")
+        document.write("<p><br>isbn"+book.isbn)
+        document.write("<br>isbn"+book.banme)
+        document.write("<br>isbn"+book.cost)
+
+        book.displayBook()
+    
+
+
+
+        document.write("ALL EMPLOYEES:"+JSON.stringify(employee))
+        document.write("<table>")
+        for(const emp of employee){
+            document.write("<tr>")
+            document.write("<td>"+emp.id+"</td>")
+            document.write("<td>"+emp.name+"</td>")
+            document.write("<td>"+emp.DOB+"</td>")
+            document.write("</tr>")
+        }
+        document.write("</table>")
+    </script>
+</body>
+</html>

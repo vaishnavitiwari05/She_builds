@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const arr1=[12,45,67,9,78,48]
+        console.log(arr1)
+        arr2=arr1.map(function(a){
+            return a*a
+        })
+        console.log(arr2)
+         
+        arr3=arr1.map((a)=>a*a)
+        console.log(arr3)
+
+
+
+        //SORTING 
+        arr1.sort(function(a,b){
+            return a-b
+        })
+        console.log("SORTING ASCENDING ORDER:"+arr1)
+
+        arr1.sort((a,b)=>b-a)
+        console.log("SORTING IN DESCENDING ORDER:"+arr1)
+    </script>
+</body>
+</html>

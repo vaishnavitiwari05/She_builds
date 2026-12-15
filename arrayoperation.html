@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fruit Array Operations</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            background-color: rgb(100, 87, 220);
+            padding: 40px;
+        }
+
+        .container {
+            background-color: white;
+            width: 300px;
+            min-height: 400px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgb(219, 135, 135);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        li {
+            padding: 8px;
+            margin: 8px;
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Enter Fruit</h2>
+
+        <input type="text" id="fruit" placeholder="Enter Fruit">
+
+        <button onclick="addFruit()">Push - Add Last</button>
+
+        <button onclick="addFirst()">Unshift - Add First</button>
+
+        <button onclick="removeLast()">Pop - Remove Last</button>
+
+        <button onclick="removeFirst()">Shift - Remove First</button>
+
+        <button onclick="sortAsc()">Sort Ascending (A-Z)</button>
+
+        <button onclick="sortDesc()">Sort Descending (Z-A)</button>
+
+        <input type="text" id="search" placeholder="Enter Fruit to Search">
+
+        <button onclick="searchFruit()">Search Fruit</button>
+
+    </div>
+
+    <div class="container">
+
+        <h2>All Fruit List</h2>
+
+        <ul id="fruitList"></ul>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script>
+
+        let fruits = [];
+
+        function addFruit() {
+
+            let f = document.getElementById("fruit").value;
+
+            if (f == "") {
+                alert("Enter a fruit");
+            }
+            else {
+                fruits.push(f);
+                displayFruit();
+                document.getElementById("fruit").value = "";
+            }
+        }
+
+        function addFirst() {
+
+            let f = document.getElementById("fruit").value;
+
+            if (f == "") {
+                alert("Enter a fruit");
+            }
+            else {
+                fruits.unshift(f);
+                displayFruit();
+                document.getElementById("fruit").value = "";
+            }
+        }
+
+        function removeLast() {
+
+            if (fruits.length == 0) {
+                alert("List is empty");
+            }
+            else {
+                fruits.pop();
+                displayFruit();
+            }
+        }
+
+        function removeFirst() {
+
+            if (fruits.length == 0) {
+                alert("List is empty");
+            }
+            else {
+                fruits.shift();
+                displayFruit();
+            }
+        }
+
+        function sortAsc() {
+
+            fruits.sort();
+            displayFruit();
+
+        }
+
+        function sortDesc() {
+
+            fruits.sort();
+            fruits.reverse();
+            displayFruit();
+
+        }
+
+        function searchFruit() {
+
+            let f = document.getElementById("search").value;
+
+            let index = fruits.indexOf(f);
+
+            if (index == -1) {
+                document.getElementById("result").innerHTML =
+                    "Fruit Not Found";
+            }
+            else {
+                document.getElementById("result").innerHTML =
+                    f + " found at index " + index;
+            }
+
+        }
+
+        function displayFruit() {
+
+            let list = document.getElementById("fruitList");
+
+            list.innerHTML = "";
+
+            for (let i = 0; i < fruits.length; i++) {
+
+                let li = document.createElement("li");
+
+                li.innerHTML = fruits[i];
+
+                list.appendChild(li);
+
+            }
+
+            document.getElementById("result").innerHTML =
+                "Total Fruits: " + fruits.length;
+
+        }
+
+    </script>
+
+</body>
+</html>

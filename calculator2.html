@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .style1 {
+        border: 1px solid black;
+        margin-left: 250pt;
+        margin-right: 250pt;
+        background-color: lightyellow;
+        padding: 20pt;
+        width: 30%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="style1">
+      <h2>Addition of two numbers</h2>
+      <div>
+        <label for="input1">Enter number 1:</label>
+        <input type="text" id="input1" />
+      </div>
+      <div>
+        <label for="input2">Enter number 2:</label>
+        <input type="text" id="input2" />
+      </div>
+      <div>
+        <button type="button" onclick="addNumbers()">Add</button>
+      </div>
+      <div>
+        <label for="input3">Result:</label>
+        <input type="text" id="input3" />
+      </div>
+    </div>
+
+    <script>
+      function addNumbers() {
+        var num1 = parseFloat(document.getElementById("input1").value);
+        var num2 = parseFloat(document.getElementById("input2").value);
+       if (num1 === NaN) {
+        alert("Please enter a valid number in the first input field.");
+        return;
+       }
+         if (num2 === NaN) {
+        alert("Please enter a valid number in the second input field.");
+        return;
+       }
+       else{
+        var sum = num1 + num2;
+        document.getElementById("input3").value = sum;}
+      }
+    </script>
+  </body>
+</html>

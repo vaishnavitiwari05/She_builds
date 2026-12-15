@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Program</title>
+
+    <style>
+        .col {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+      
+
+    img {
+      width: 320px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    button {
+      padding: 10px 18px;
+      font-size: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #2563eb;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    </style>
+
+    <script>
+        var c = 1;
+
+        function changeIt() {
+            document.getElementById("id1").innerHTML = "hello world changed";
+        }
+
+        function increment() {
+            c++;
+            document.getElementById("id2").innerHTML = "Count is " + c;
+        }
+
+        function decrement() {
+            c--;
+            document.getElementById("id2").innerHTML = "Count is " + c;
+        }
+
+        function resetCounter() {
+            c = 1;
+            document.getElementById("id2").innerHTML = "Count is " + c;
+        }
+     
+    </script>
+</head>
+
+<body>
+    <div id="id1" onclick="changeIt()" class="col">
+        hello world
+        <br><br>
+    </div>
+
+    <div class="col">
+        <h2>Counter Program</h2>
+
+        <span id="id2">
+            Count is 1
+        </span>
+
+        <br><br>
+
+        <button onclick="increment()">Increment</button>
+        <button onclick="decrement()">Decrement</button>
+        <button onclick="resetCounter()">Reset</button>
+    </div>
+    
+    <div>
+        <img
+    id="gallery-image"
+    src="https://picsum.photos/id/1015/600/400"
+    alt="Mountain river landscape"
+  />
+  <button id="change-btn" type="button">Next Image</button>
+    </div>
+    <script>
+         const images = [
+      {
+        src: "https://picsum.photos/id/1015/600/400",
+        alt: "Mountain river landscape",
+      },
+      {
+        src: "https://picsum.photos/id/1018/600/400",
+        alt: "Misty mountain valley",
+      },
+      {
+        src: "https://picsum.photos/id/1025/600/400",
+        alt: "Pug wrapped in a blanket",
+      },
+    ];
+
+    let currentIndex = 0;
+    const imgElement = document.getElementById("gallery-image");
+    const changeBtn = document.getElementById("change-btn");
+
+    function cycleImage() {
+      currentIndex = (currentIndex + 1) % images.length;
+      imgElement.src = images[currentIndex].src;
+      imgElement.alt = images[currentIndex].alt;
+    }
+
+    // Change image when clicking the button or the image itself
+    changeBtn.addEventListener("click", cycleImage);
+    imgElement.addEventListener("click", cycleImage);
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var numbers = [12,34,56,78,90,23,45,67,89,10];
+        var sum=0;
+        var numbers2=new Array(56,78,45,34,80);
+        var numbers3=numbers.concat(numbers2);
+        console.log("Numbers3: "+numbers3);
+        console.log("Numbers1: "+numbers);
+        console.log("Numbers2: "+numbers2);
+
+        document.write("Numbers1: "+numbers+"<br>");
+        document.write("<br>Numbers2: "+numbers2+"<br>");
+        document.write("<br>Numbers3: "+numbers3+"<br>");
+
+        for(index=0;index<numbers.length;index++){
+        document.write(numbers[index]+" ");
+        }
+
+        for(key in numbers2){
+            document.write(numbers2[key]+" ");
+
+        }
+        for(i of numbers2){
+            document.write(i+", ")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var arr1=[1,2,3,4,5,6]
+        var arr2=arr1 //arr1 & arr2 both refer to the same array
+
+        console.log(arr1)
+        console.log(arr2)
+
+        arr2.push(999)
+        console.log(arr1)
+
+        //spread operator makes separate copy denoted by...
+
+        arr3=[...arr1]
+        document.write('arr3 ',arr3)
+
+        arr1.push(777)
+        document.write('<p>arr2 ',arr2)
+
+        document.write('<p>arr3 ',arr3)
+        </script>
+</body>
+</html>

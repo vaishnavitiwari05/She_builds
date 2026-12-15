@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var name="vaishnavi";
+        var id=100;
+        var salary=10000;
+        console.log("id is: "+id+",\n name is: "+name+", \nsalary is: "+salary);
+        document.write("id is: "+id+",<br> name is: "+name+",<br> salary is: "+salary);
+        
+        document.write("id is: "+id+",<br> name is: "+name+",<br> salary is: "+salary.toFixed(2));
+        document.write("<p>using interpolation with quote operator</p>");
+        document.write(`id is: ${id},<br> name is: ${name},<br> salary is: ${salary.toFixed(2)}<br>`);
+
+
+        var myc_program=`#include&lt;stdio.h&gt;
+int main(){
+    int p=100;
+    <br>
+    float rate=0.05f;
+    <br>
+    int time=5;
+    <br>
+    float si=p*rate*time;
+    <br>
+
+    printf("simple interest is: %f",si);
+    <br>
+    return 0;} 
+   `
+ document.write(myc_program);
+    </script>
+</body>
+</html>
